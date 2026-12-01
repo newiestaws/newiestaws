@@ -1,16 +1,36 @@
-## Hi there 👋
+### Hi there 👋, I'm Ameer!
 
-<!--
-**newiestaws/newiestaws** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Junior Cloud & Security Engineer** transitioning into IT with a strong focus on **Amazon Web Services (AWS)**, Linux administration, networking fundamentals, and Infrastructure-as-Code.
 
-Here are some ideas to get you started:
+- 🌱 Currently learning: **AWS Core Services (IAM, EC2, S3, VPC)**, **Linux**, **Networking**, and **Terraform**
+- 🛠️ Building: Hands-on cloud architecture & security labs from scratch
+- 🎯 Goal: Landing an entry-level **Cloud Support / Junior Cloud Engineer** role
+- 🤝 Open to: Mentorship, entry-level opportunities, and cloud study groups
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Tech Stack & Learning Roadmap
+
+**Cloud & Infrastructure**
+![AWS](https://shields.io)
+![Linux](https://shields.io)
+![Terraform](https://shields.io)
+![Docker](https://shields.io)
+
+**Tools & Scripting**
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Bash](https://shields.io)
+![Python](https://shields.io)
+
+---
+
+### 📂 Featured Cloud Labs *(Coming Soon)*
+1. **Secure AWS VPC Architecture** — Designing public/private subnets, NAT Gateways, and Security Groups.
+2. **IAM Least-Privilege & S3 Security** — Hardening cloud storage with bucket policies, encryption, and MFA.
+3. **Automated Linux Web Server** — Deploying an EC2 instance with Bash user-data scripts and SSH hardening.
+
+---
+
+### 📊 GitHub Activity
+![NewiestAWS's GitHub Stats](https://vercel.app)
