@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Ameer!
+### Hi there 👋, I'm Amir!
 
 **Aspiring Junior Cloud & Security Engineer** transitioning into IT with a strong focus on **Amazon Web Services (AWS)**, Linux administration, networking fundamentals, and Infrastructure-as-Code.
 
